@@ -17,11 +17,11 @@
                 "id": 106586124,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-23T11:28:13Z",
-                "open_issues": 48,
+                "last_commit": "2026-11-30T11:27:18Z",
+                "open_issues": 49,
                 "owner": "redcanaryco",
                 "repo": "atomic-red-team",
-                "stars": 12941,
+                "stars": 12956,
                 "topics": [
                   "mitre",
                   "mitre-attack"
@@ -41,11 +41,11 @@
                 "id": 112409981,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T23:06:24Z",
-                "open_issues": 54,
+                "last_commit": "2026-12-01T18:28:02Z",
+                "open_issues": 60,
                 "owner": "apache",
                 "repo": "caldera",
-                "stars": 7584,
+                "stars": 7595,
                 "topics": [
                   "adversary-emulation",
                   "caldera",
@@ -72,7 +72,7 @@
                 "license": "MIT",
                 "last_commit": "2025-09-23T10:20:43Z",
                 "open_issues": 4,
-                "owner": "NextronSystems",
+                "owner": "Nextron-Labs",
                 "repo": "APTSimulator",
                 "stars": 2796,
                 "topics": []
@@ -270,7 +270,7 @@
                 "open_issues": 29,
                 "owner": "mandiant",
                 "repo": "flare-vm",
-                "stars": 9383,
+                "stars": 9388,
                 "topics": [
                   "flare",
                   "malware-analysis",
@@ -291,11 +291,11 @@
                 "id": 309820286,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T09:38:31Z",
-                "open_issues": 4188,
+                "last_commit": "2026-12-01T18:40:41Z",
+                "open_issues": 4231,
                 "owner": "fleetdm",
                 "repo": "fleet",
-                "stars": 7288,
+                "stars": 7292,
                 "topics": [
                   "ai-native",
                   "device-management",
@@ -337,7 +337,7 @@
                 "open_issues": 189,
                 "owner": "google",
                 "repo": "grr",
-                "stars": 5117,
+                "stars": 5118,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:50:23.757Z"
@@ -355,7 +355,7 @@
                 "language": "Go",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T05:49:14Z",
-                "open_issues": 69,
+                "open_issues": 71,
                 "owner": "Velocidex",
                 "repo": "velociraptor",
                 "stars": 4535,
@@ -454,10 +454,10 @@
                 "language": "Shell",
                 "license": "LGPL-3.0",
                 "last_commit": "2026-11-10T13:03:45Z",
-                "open_issues": 442,
+                "open_issues": 445,
                 "owner": "dfir-iris",
                 "repo": "iris-web",
-                "stars": 1639,
+                "stars": 1641,
                 "topics": [
                   "csirt-tooling",
                   "digital-forensics",
@@ -667,8 +667,8 @@
                 "id": 1279470595,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T14:46:44Z",
-                "open_issues": 36,
+                "last_commit": "2026-12-01T16:02:13Z",
+                "open_issues": 44,
                 "owner": "cynative",
                 "repo": "cynative",
                 "stars": 236,
@@ -818,7 +818,7 @@
                 "open_issues": 4,
                 "owner": "tclahr",
                 "repo": "uac",
-                "stars": 1539,
+                "stars": 1540,
                 "topics": [
                   "aix",
                   "collector",
@@ -856,11 +856,11 @@
                 "id": 3914697,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-12T00:57:41Z",
-                "open_issues": 69,
+                "last_commit": "2026-12-01T17:25:15Z",
+                "open_issues": 70,
                 "owner": "simsong",
                 "repo": "bulk_extractor",
-                "stars": 1452,
+                "stars": 1453,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:50:23.757Z"
@@ -1077,7 +1077,7 @@
                 "open_issues": 500,
                 "owner": "Shuffle",
                 "repo": "Shuffle",
-                "stars": 2496,
+                "stars": 2498,
                 "topics": [
                   "automation",
                   "cybersecurity",
@@ -1269,7 +1269,7 @@
                 "open_issues": 5,
                 "owner": "sbousseaden",
                 "repo": "EVTX-ATTACK-SAMPLES",
-                "stars": 2656,
+                "stars": 2658,
                 "topics": [
                   "dataset",
                   "detection-engineering",
@@ -1348,7 +1348,7 @@
                 "open_issues": 0,
                 "owner": "Security-Onion-Solutions",
                 "repo": "security-onion",
-                "stars": 3136,
+                "stars": 3137,
                 "topics": [
                   "dfir",
                   "hunting",
@@ -1481,11 +1481,11 @@
                 "id": 77276660,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:07:21Z",
-                "open_issues": 404,
+                "last_commit": "2026-12-01T12:04:52Z",
+                "open_issues": 415,
                 "owner": "SigmaHQ",
                 "repo": "sigma",
-                "stars": 11610,
+                "stars": 11623,
                 "topics": [
                   "elasticsearch",
                   "ids",
@@ -1547,11 +1547,11 @@
                 "id": 296518768,
                 "language": "Rust",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T05:16:50Z",
+                "last_commit": "2026-12-01T00:15:53Z",
                 "open_issues": 19,
                 "owner": "Yamato-Security",
                 "repo": "hayabusa",
-                "stars": 3525,
+                "stars": 3529,
                 "topics": [
                   "attack",
                   "cybersecurity",
@@ -1593,7 +1593,7 @@
                 "open_issues": 23,
                 "owner": "JPCERTCC",
                 "repo": "LogonTracer",
-                "stars": 3310,
+                "stars": 3311,
                 "topics": [
                   "active-directory",
                   "blueteam",
@@ -1653,7 +1653,7 @@
                 "open_issues": 14,
                 "owner": "ahmedkhlief",
                 "repo": "APT-Hunter",
-                "stars": 1437,
+                "stars": 1439,
                 "topics": [
                   "apt-attacks",
                   "forensic-analysis",
@@ -1679,11 +1679,11 @@
                 "id": 343939740,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:58:32Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T21:11:42Z",
+                "open_issues": 1,
                 "owner": "wagga40",
                 "repo": "Zircolite",
-                "stars": 883,
+                "stars": 885,
                 "topics": [
                   "auditd",
                   "detection",
@@ -1913,7 +1913,7 @@
                 "open_issues": 221,
                 "owner": "volatilityfoundation",
                 "repo": "volatility",
-                "stars": 8059,
+                "stars": 8060,
                 "topics": [
                   "malware",
                   "memory",
@@ -1940,7 +1940,7 @@
                 "open_issues": 186,
                 "owner": "volatilityfoundation",
                 "repo": "volatility3",
-                "stars": 4642,
+                "stars": 4643,
                 "topics": [
                   "digital-investigation",
                   "forensics",
@@ -1971,7 +1971,7 @@
                 "open_issues": 14,
                 "owner": "ufrisk",
                 "repo": "MemProcFS",
-                "stars": 4433,
+                "stars": 4434,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:50:23.757Z"
@@ -2009,8 +2009,8 @@
                 "id": 190660866,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:22:45Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-30T18:26:27Z",
+                "open_issues": 3,
                 "owner": "microsoft",
                 "repo": "avml",
                 "stars": 1138,
@@ -2299,10 +2299,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-24T08:15:08Z",
-                "open_issues": 15,
+                "open_issues": 18,
                 "owner": "cugu",
                 "repo": "awesome-forensics",
-                "stars": 5270,
+                "stars": 5272,
                 "topics": [
                   "computer-forensics",
                   "dfir",
@@ -2351,7 +2351,7 @@
                 "open_issues": 9,
                 "owner": "jaegeral",
                 "repo": "security-apis",
-                "stars": 1007,
+                "stars": 1008,
                 "topics": [
                   "awesome-list",
                   "json",
@@ -2412,7 +2412,7 @@
                 "open_issues": 81,
                 "owner": "SwiftOnSecurity",
                 "repo": "sysmon-config",
-                "stars": 5745,
+                "stars": 5747,
                 "topics": [
                   "logging",
                   "monitoring",
@@ -2477,7 +2477,7 @@
                 "open_issues": 25,
                 "owner": "olafhartong",
                 "repo": "sysmon-modular",
-                "stars": 3206,
+                "stars": 3207,
                 "topics": [
                   "dfir",
                   "mitre-attack",
@@ -2584,27 +2584,6 @@
             },
             {
               "node_type": "item",
-              "title": "Munin",
-              "description": "Online hash checker for VirusTotal and other services.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Online hash checker for Virustotal and other services",
-                "homepage": null,
-                "id": 106272668,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-25T09:56:41Z",
-                "open_issues": 27,
-                "owner": "Neo23x0",
-                "repo": "munin",
-                "stars": 859,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T13:50:23.757Z"
-            },
-            {
-              "node_type": "item",
               "title": "Wiretap",
               "description": "Open-source application firewall and network observer that captures outbound connections per process, evaluates them against Sigma rules and threat-intel feeds, keeps a bounded forensic ring buffer of traffic, and can automatically block suspicious flows.",
               "children": [],
@@ -2615,11 +2594,11 @@
                 "id": 1400284027,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T10:24:52Z",
+                "last_commit": "2026-12-01T12:48:16Z",
                 "open_issues": 8,
                 "owner": "aixisstudio",
                 "repo": "Wiretap",
-                "stars": 854,
+                "stars": 916,
                 "topics": [
                   "application-firewall",
                   "cybersecurity",
@@ -2644,6 +2623,27 @@
                 ]
               },
               "first_seen": "2026-11-28T09:50:38.754Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Munin",
+              "description": "Online hash checker for VirusTotal and other services.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Online hash checker for Virustotal and other services",
+                "homepage": null,
+                "id": 106272668,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-25T09:56:41Z",
+                "open_issues": 27,
+                "owner": "Neo23x0",
+                "repo": "munin",
+                "stars": 859,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T13:50:23.757Z"
             },
             {
               "node_type": "item",
@@ -2964,7 +2964,7 @@
                 "open_issues": 0,
                 "owner": "certsocietegenerale",
                 "repo": "IRM",
-                "stars": 1155,
+                "stars": 1156,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:50:23.757Z"
@@ -2985,7 +2985,7 @@
                 "open_issues": 1,
                 "owner": "aws-samples",
                 "repo": "aws-incident-response-playbooks",
-                "stars": 1125,
+                "stars": 1126,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:50:23.757Z"
@@ -3113,11 +3113,11 @@
                 "id": 1209966933,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:08:40Z",
-                "open_issues": 1091,
+                "last_commit": "2026-12-01T18:42:28Z",
+                "open_issues": 1115,
                 "owner": "morluto",
                 "repo": "rea",
-                "stars": 484060,
+                "stars": 485879,
                 "topics": [
                   "agent-skills",
                   "ai",
@@ -3155,11 +3155,11 @@
                 "id": 173228436,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T11:05:10Z",
-                "open_issues": 2209,
+                "last_commit": "2026-12-01T14:12:15Z",
+                "open_issues": 2218,
                 "owner": "NationalSecurityAgency",
                 "repo": "ghidra",
-                "stars": 101747,
+                "stars": 101879,
                 "topics": [
                   "disassembler",
                   "reverse-engineering",
@@ -3180,11 +3180,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T08:08:32Z",
-                "open_issues": 802,
+                "last_commit": "2026-12-01T18:38:43Z",
+                "open_issues": 800,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25538,
+                "stars": 25550,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -3216,7 +3216,7 @@
                 "open_issues": 504,
                 "owner": "rizinorg",
                 "repo": "cutter",
-                "stars": 20290,
+                "stars": 20298,
                 "topics": [
                   "cutter",
                   "debugger",
@@ -3239,11 +3239,11 @@
                 "id": 272815213,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T08:26:05Z",
+                "last_commit": "2026-12-01T16:09:45Z",
                 "open_issues": 332,
                 "owner": "mandiant",
                 "repo": "capa",
-                "stars": 6374,
+                "stars": 6377,
                 "topics": [
                   "binary-analysis",
                   "gsoc-2026",
@@ -3288,10 +3288,10 @@
                 "language": "C",
                 "license": "LGPL-3.0",
                 "last_commit": "2026-11-30T09:44:56Z",
-                "open_issues": 699,
+                "open_issues": 711,
                 "owner": "rizinorg",
                 "repo": "rizin",
-                "stars": 4261,
+                "stars": 4267,
                 "topics": [
                   "debugging",
                   "exploitation",
@@ -3315,10 +3315,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-30T10:53:44Z",
-                "open_issues": 25,
+                "open_issues": 26,
                 "owner": "kevoreilly",
                 "repo": "CAPEv2",
-                "stars": 3725,
+                "stars": 3726,
                 "topics": [
                   "cape",
                   "configs",
@@ -3587,10 +3587,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T10:19:55Z",
-                "open_issues": 252,
+                "open_issues": 253,
                 "owner": "google",
                 "repo": "timesketch",
-                "stars": 3459,
+                "stars": 3461,
                 "topics": [
                   "analysis",
                   "dfir",
@@ -3614,10 +3614,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T06:10:05Z",
-                "open_issues": 386,
+                "open_issues": 390,
                 "owner": "log2timeline",
                 "repo": "plaso",
-                "stars": 2206,
+                "stars": 2208,
                 "topics": [
                   "forensics",
                   "parsing",
@@ -3642,7 +3642,7 @@
                 "open_issues": 41,
                 "owner": "cyb3rfox",
                 "repo": "Aurora-Incident-Response",
-                "stars": 1090,
+                "stars": 1091,
                 "topics": [
                   "incident-management",
                   "incident-response",
@@ -3791,7 +3791,7 @@
                 "open_issues": 10,
                 "owner": "keydet89",
                 "repo": "RegRipper3.0",
-                "stars": 733,
+                "stars": 734,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:50:23.757Z"
@@ -3833,7 +3833,7 @@
                 "open_issues": 4,
                 "owner": "gfoss",
                 "repo": "PSRecon",
-                "stars": 493,
+                "stars": 494,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:50:23.757Z"
@@ -3896,7 +3896,7 @@
                 "open_issues": 10,
                 "owner": "DFIR-ORC",
                 "repo": "dfir-orc",
-                "stars": 457,
+                "stars": 458,
                 "topics": [
                   "collection",
                   "dfir",
@@ -4028,7 +4028,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:08:58.551Z",
+    "last_updated": "2026-12-01T18:44:01.461Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of tools for incident response. With repository stars⭐ and forks🍴",
